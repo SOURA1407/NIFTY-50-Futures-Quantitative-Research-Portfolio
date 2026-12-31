@@ -1,19 +1,12 @@
-# Core numerical/data dependencies used in the research environment
+# Core numerical and data libraries
 numpy==2.4.6
 pandas==3.0.5
+scipy==1.17.1
+
+# Statistical analysis and visualisation
+statsmodels
+matplotlib
 
 # Notebook environment
 jupyterlab
 ipykernel
-
-# Research visualisation
-matplotlib
-seaborn
-
-# Statistical analysis
-scipy
-statsmodels
-scikit-learn
-
-# Excel input/output support
-openpyxl
