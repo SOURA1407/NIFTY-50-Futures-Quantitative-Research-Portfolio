@@ -14,7 +14,7 @@ A systematic historical study of technical-indicator combinations in NIFTY 50 in
 | Expiry-selected continuous series | 108 selected contracts; 107 roll events |
 | Rollover convention | Previous trading session before expiry |
 | Execution model | Signal at close; next-session actual futures-contract open; historical lot size |
-| Environment | Python 3.11.4; pinned packages in `requirements.txt` |
+| Environment | Notebook metadata: Python 3.11.4; core numerical packages pinned in `requirements.txt` |
 
 The standardised master and expiry-selected continuous series are different datasets, explaining the 110-versus-108 contract counts. Predictive-feature train/validation/test splits (2018–2022 / 2023–2024 / 2025–11 Dec 2026) are distinct from the annual walk-forward portfolio folds (2022–2026). The 2026 fold is partial. The 2025 portfolio fold had no qualifying family and generated no trades.
 
@@ -50,14 +50,15 @@ The supporting data, experiment registry, result tables, figures and auxiliary s
 
 ## Reproducing the research
 
-1. Install Python **3.11.4**.
-2. Install the pinned dependencies: `python -m pip install -r requirements.txt`.
-3. Obtain the required historical futures data independently and confirm that your licence permits the intended use.
-4. Place the six input CSV files at the exact paths documented in [data/README.md](data/README.md).
-5. From the project root, run `python build_continuous_data.py` and then `jupyter lab`.
-6. Open the notebook and execute cells from top to bottom.
+The repository currently contains the notebook and report, but not the historical input data or the auxiliary data-construction scripts. It is therefore **not yet a self-contained, end-to-end reproducible release**.
 
-**Important reproducibility qualification:** the published notebook is valid notebook JSON and has had saved outputs and execution counters cleared. A fresh-environment end-to-end execution of this exact published copy has not yet been independently completed. The archived report and result tables are historical research artefacts, not a fresh reproduction by this repository publication.
+1. Use the Python version recorded in the notebook metadata (3.11.4).
+2. Install the listed dependencies with `python -m pip install -r requirements.txt`.
+3. Obtain the historical NIFTY futures source files independently, subject to the applicable data licence.
+4. Review the dataset filenames and expected locations in the notebook's Stage 2 configuration.
+5. The missing input data and supporting scripts must be added before a clean end-to-end run can be performed from this repository.
+
+**Reproducibility qualification:** the published notebook has its saved outputs and execution counters cleared. Its metadata records that this exact cleaned copy was not freshly executed. The report describes a clean-kernel run of an earlier source notebook; that is not proof that the currently published copy runs end-to-end.
 
 ## Limitations
 
