@@ -41,14 +41,12 @@ The notebook contains 16 stages spanning research design and data quality; conti
 
 ## Repository contents
 
-- `notebooks/NIFTY_research_framework.ipynb` — cleaned research notebook; outputs and execution counters cleared.
-- `reports/NIFTY_Research_Report.pdf` — archived written report.
-- `experiments/research_experiment_registry.csv` — historical experiment registry export.
-- `results/tables/` — curated portfolio and diagnostic tables.
-- `results/figures/` — four archived performance figures.
-- `build_continuous_data.py` — continuous-series and roll-event construction.
-- `REPRODUCIBILITY_CHECKLIST.md` — reproducibility status and outstanding checks.
-- `data/README.md` — input-data requirements and licensing precautions.
+- `notebooks/NIFTY_Research.ipynb` — cleaned research notebook; saved outputs and execution counters cleared.
+- `reports/NIFTY_Research_Report.pdf` — 17-page research report.
+- `requirements.txt` — core Python dependencies used by the notebook.
+- `.gitignore` — excludes local Python, notebook and editor artefacts.
+
+The supporting data, experiment registry, result tables, figures and auxiliary scripts are not yet included in this public repository. The notebook expects local input files; see its data-path configuration before running it.
 
 ## Reproducing the research
 
