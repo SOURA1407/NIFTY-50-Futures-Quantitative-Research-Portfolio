@@ -41,24 +41,26 @@ The notebook contains 16 stages spanning research design and data quality; conti
 
 ## Repository contents
 
-- `notebooks/NIFTY_Research.ipynb` — cleaned research notebook; saved outputs and execution counters cleared.
+- `notebooks/NIFTY_Research.ipynb` — research notebook; saved outputs and execution counters cleared for publication.
 - `reports/NIFTY_Research_Report.pdf` — 17-page research report.
+- `results/tables/` — 11 CSV files covering portfolio results, family/year/direction breakdowns, selection decisions, drawdowns, slippage sensitivity, exploratory references and the experiment registry.
+- `results/figures/` — four figures: cumulative P&L, drawdown, performance by family and performance by year.
 - `requirements.txt` — core Python dependencies used by the notebook.
 - `.gitignore` — excludes local Python, notebook and editor artefacts.
 
-The supporting data, experiment registry, result tables, figures and auxiliary scripts are not yet included in this public repository. The notebook expects local input files; see its data-path configuration before running it.
+The historical input datasets and auxiliary data-construction scripts are not included. The notebook expects local input files; see its data-path configuration before running it.
 
 ## Reproducing the research
 
-The repository currently contains the notebook and report, but not the historical input data or the auxiliary data-construction scripts. It is therefore **not yet a self-contained, end-to-end reproducible release**.
+The repository contains the research notebook, report and selected result exports, but not the historical input data or the auxiliary data-construction scripts. It is therefore **not a self-contained, end-to-end reproducible release**.
 
 1. Use the Python version recorded in the notebook metadata (3.11.4).
 2. Install the listed dependencies with `python -m pip install -r requirements.txt`.
 3. Obtain the historical NIFTY futures source files independently, subject to the applicable data licence.
 4. Review the dataset filenames and expected locations in the notebook's Stage 2 configuration.
-5. The missing input data and supporting scripts must be added before a clean end-to-end run can be performed from this repository.
+5. Add the required input data and supporting scripts before attempting a clean end-to-end run from this repository.
 
-**Reproducibility qualification:** the published notebook is the same research notebook code that generated the reported results. It was renamed for publication and its saved outputs and execution counters were cleared afterwards. The notebook was successfully executed before this cleanup, but the cleaned public copy has not been rerun since. Historical input data and auxiliary rebuild scripts are not included, so the repository is not currently self-contained for an independent end-to-end reproduction.
+**Reproducibility qualification:** the published notebook is the same research notebook code that generated the reported results. It was renamed for publication and its saved outputs and execution counters were cleared afterwards. The notebook was successfully executed before this cleanup, but the cleaned public copy has not been rerun since. Historical input data and auxiliary rebuild scripts are not included, so independent end-to-end reproduction is not currently possible from this repository alone.
 
 ## Limitations
 
