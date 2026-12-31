@@ -1,0 +1,19 @@
+# Core numerical/data dependencies used in the research environment
+numpy==2.4.6
+pandas==3.0.5
+
+# Notebook environment
+jupyterlab
+ipykernel
+
+# Research visualisation
+matplotlib
+seaborn
+
+# Statistical analysis
+scipy
+statsmodels
+scikit-learn
+
+# Excel input/output support
+openpyxl
