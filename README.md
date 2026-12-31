@@ -58,7 +58,7 @@ The repository currently contains the notebook and report, but not the historica
 4. Review the dataset filenames and expected locations in the notebook's Stage 2 configuration.
 5. The missing input data and supporting scripts must be added before a clean end-to-end run can be performed from this repository.
 
-**Reproducibility qualification:** the published notebook has its saved outputs and execution counters cleared. Its metadata records that this exact cleaned copy was not freshly executed. The report describes a clean-kernel run of an earlier source notebook; that is not proof that the currently published copy runs end-to-end.
+**Reproducibility qualification:** the published notebook is the same research notebook code that generated the reported results. It was renamed for publication and its saved outputs and execution counters were cleared afterwards. The notebook was successfully executed before this cleanup, but the cleaned public copy has not been rerun since. Historical input data and auxiliary rebuild scripts are not included, so the repository is not currently self-contained for an independent end-to-end reproduction.
 
 ## Limitations
 
